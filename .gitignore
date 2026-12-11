@@ -1,0 +1,15 @@
+# Specific file
+pathtest.py
+atr.py
+
+# All Python cache files
+__pycache__/
+
+# All .log files
+*.log
+
+# Environment files
+.env
+
+# Specific folder
+temp/
