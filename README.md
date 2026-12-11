@@ -1,28 +1,30 @@
 HHQ Files — CLI File Manager
+=============================
 
 A simple Python-based command-line file manager.
 
 HHQ Files is an early-stage project exploring filesystem management through Python and the terminal.
 
-Current Features
-
+CURRENT FEATURES
+----------------
 - Displays the application title.
 - Shows the current working directory.
-- Lists files and directories in the current working directory.
-- Uses Python's built-in "os" module.
+- Lists files and directories in the current directory.
+- Uses Python's built-in os module.
 
-Requirements
-
+REQUIREMENTS
+------------
 - Python 3.x
 - Terminal or command-line environment.
 
-Installation
+INSTALLATION
+------------
 
 Clone the repository:
 
 git clone https://github.com/Sejitz/CLI-File-Manager.git
 
-Navigate into the project directory:
+Navigate into the project:
 
 cd CLI-File-Manager
 
@@ -30,23 +32,23 @@ Run the program:
 
 python main.py
 
-Technologies
-
+TECHNOLOGIES
+------------
 - Python
-- "os" module
+- os module
 
-Development Status
+DEVELOPMENT STATUS
+------------------
+Currently under development.
 
-<escape>🚧</escape> Currently under development.
+More file management features will be added in future updates.
 
-This project will gradually evolve into a more functional terminal-based file manager.
-
-Author
-
+AUTHOR
+------
 Sejitz
 
-"GitHub Profile" (https://github.com/Sejitz)
+GitHub: https://github.com/Sejitz
 
-License
-
+LICENSE
+-------
 Not yet specified.
